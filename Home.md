@@ -43,7 +43,7 @@ A simple Gym Management system built on **Frappe Framework** to manage gym membe
 
 ```bash
 cd frappe-bench/
-git clone git@github.com:Apeksha-Raut/gym_management.git
-bench get-app gym_management
+git clone git@github.com:Apeksha-Raut/gym_management.git apps/gym_management
 bench --site your-site install-app gym_management
+
 
