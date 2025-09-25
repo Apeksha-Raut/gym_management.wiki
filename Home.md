@@ -42,5 +42,8 @@ A simple Gym Management system built on **Frappe Framework** to manage gym membe
 1. Navigate to your Frappe bench apps folder:
 
 ```bash
-cd frappe-bench/apps
+cd frappe-bench/
+git clone git@github.com:Apeksha-Raut/gym_management.git
+bench get-app gym_management
+bench --site your-site install-app gym_management
 
